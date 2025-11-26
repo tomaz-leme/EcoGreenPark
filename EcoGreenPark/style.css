@@ -1,0 +1,153 @@
+/* ----------------- CONFIGURAÇÕES GERAIS ----------------- */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background-color: #f4fdf6;
+    color: #033d2d;
+}
+
+h2 {
+    margin-bottom: 1rem;
+    color: #0d5938;
+    text-align: center;
+}
+
+/* Novo estilo para títulos das seções */
+.section-title {
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 2.5rem;
+    color: #0d5938;
+    border-bottom: 3px solid #0d5938;
+    display: inline-block;
+    padding-bottom: 5px;
+}
+
+.sub-section-title {
+    color: #0d5938;
+    margin-bottom: 15px;
+    font-size: 1.8rem;
+}
+
+
+/* ----------------- CABEÇALHO (NAVBAR) ----------------- */
+header {
+    padding: 0;
+    font-weight: bold;
+}
+
+a.logo {
+    font-size: 1.6rem;
+    color: white !important;
+}
+
+a.logo:hover {
+    color: #ddd !important;
+}
+
+.custom-navbar {
+    background-color: #0d5938 !important;
+    width: 100%;
+}
+
+.nav-link {
+    color: white !important;
+    font-weight: 600;
+}
+
+.nav-link:hover {
+    opacity: 0.8;
+}
+
+.custom-btn {
+    background-color: #0d5938 !important;
+    color: white !important;
+    border: 1px solid #0d5938 !important;
+    transition: background-color 0.3s ease;
+}
+
+.custom-btn:hover {
+    background-color: #09703f !important;
+    color: white !important;
+    border: 1px solid #09703f !important;
+}
+
+/* ----------------- CARROSSEL (BANNER) ----------------- */
+.carousel-item {
+    height: 600px; /* Altura fixa para o carrossel */
+    background-color: #09703f; /* Cor de fallback caso a imagem não carregue */
+}
+
+.carousel-img {
+    object-fit:fill; /* Garante que a imagem cubra toda a área sem distorcer */
+    height: 100%;
+    filter: brightness(70%); /* Escurece a imagem para o texto branco se destacar mais */
+}
+
+.carousel-caption {
+    background-color: rgba(0, 0, 0, 0.3); /* Fundo semi-transparente para o texto */
+    padding: 20px;
+    border-radius: 8px;
+    bottom: 20%; /* Ajusta a posição do caption */
+}
+
+.carousel-caption h1,
+.carousel-caption p {
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.7); /* Sombra mais forte para o texto */
+    color: white;
+}
+
+
+/* ----------------- GRADE PRINCIPAL & CARDS ----------------- */
+
+.main-grid {
+    padding-top: 20px;
+}
+
+.card-grid {
+    margin: 10px 0;
+}
+
+.card {
+    padding: 15px;
+    margin: 10px 0;
+    border: none;
+    border-radius: 8px;
+    background-color: white;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+}
+
+.navbar {
+    width: 100%;
+    color: white;
+}
+
+/* ----------------- RODAPÉ ----------------- */
+footer {
+    text-align: center;
+    padding: 1rem;
+    background-color: #0d5938;
+    color: white;
+}
+
+/* ----------------- RESPONSIVIDADE ----------------- */
+@media (max-width: 768px) {
+    .carousel-item {
+        height: 400px; /* Altura menor para o carrossel em telas menores */
+    }
+    .carousel-caption {
+        bottom: 5%; /* Ajusta a posição em mobile */
+        padding: 10px;
+    }
+    .carousel-caption h1 {
+        font-size: 1.8rem;
+    }
+    .carousel-caption p {
+        font-size: 0.9rem;
+    }
+}
